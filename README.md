@@ -8,9 +8,5 @@
 - **Systems & Embedded:** Python, C++, Arduino, KNX Smart Home Systems
 - **Tools:** VS Code, Laravel Herd, Android Studio, Git & GitHub, Cisco Packet Tracer
 
-### 🌱 Currently Working On
-- Building a multi-branch **Real Estate Management System** in Laravel
-- Developing a vision-guided, biometrically authorized document signing machine for my senior graduation project
-
 ### 📫 Reach Me
 - Email: diyarirafat@gmail.com
