@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Diyari Rafat Ahmed 👋
 
-<!--
-**diyarirafat/diyarirafat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4th-Year Computer Engineering Student at **Tishk International University** | Web, Mobile & Smart Home Developer.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Web:** PHP, Laravel, HTML, CSS, Tailwind CSS, JavaScript
+- **Mobile:** Flutter
+- **Systems & Embedded:** Python, C++, Arduino, KNX Smart Home Systems
+- **Tools:** VS Code, Laravel Herd, Android Studio, Git & GitHub, Cisco Packet Tracer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Working On
+- Building a multi-branch **Real Estate Management System** in Laravel
+- Developing a vision-guided, biometrically authorized document signing machine for my senior graduation project
+
+### 📫 Reach Me
+- Email: diyarirafat@gmail.com
